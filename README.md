@@ -112,20 +112,6 @@ pytest -q
 
 Transactions are stored in a local SQLite database on the machine running the app. The app does not require an external account or send financial data to an AI service. Back up the `data/expense_tracker.db` file if you need to preserve your records. Do not commit your database to a public repository.
 
-## GitHub upload
-
-Create an empty GitHub repository named `expense-tracker-pro`, then run:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Expense Tracker Pro"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/expense-tracker-pro.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your GitHub username.
 
 ## Future enhancements
 
@@ -136,6 +122,3 @@ Replace `YOUR_USERNAME` with your GitHub username.
 - PDF reports and Excel export.
 - Docker deployment and CI pipeline.
 
-## License
-
-MIT
